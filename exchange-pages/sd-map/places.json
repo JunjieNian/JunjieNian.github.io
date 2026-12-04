@@ -14,12 +14,14 @@
     "30": {"name": "30 路", "color": "#166960"},
     "35": {"name": "35 路", "color": "#a13e44"},
     "84": {"name": "84 路", "color": "#634397"},
+    "101": {"name": "101 路", "color": "#006f7c"},
     "237": {"name": "Rapid 237", "color": "#634397"},
     "901": {"name": "901 路", "color": "#945119"}
   },
   "stops": {
     "campus": "UCSD Central Campus Station",
     "gilman": "Gilman Transit Center",
+    "solana-lomas": "Hwy 101 & Lomas Santa Fe Dr",
     "la-jolla-shores": "La Jolla Shores Dr & Calle Frescota",
     "silverado": "Silverado St & Herschel Av",
     "felspar": "Mission Bl & Felspar St",
@@ -128,6 +130,15 @@
       "rides": [["30", "gilman", "silverado"]], "walk": "往 Prospect St 和 Coast Blvd 走到海湾。"
     },
     {
+      "id": "solana-beach", "name": "Solana Beach · Fletcher Cove", "group": "海岸",
+      "photos": [{"src": "photos/SolanaBeach.jpg", "alt": "Solana Beach 悬崖下的沙滩和浪花"}],
+      "coordinates": [32.99137, -117.27392],
+      "description": "Solana Beach 的海滩紧挨着海岸悬崖。徒步完 Annie’s Canyon Trail 可以顺路去看海。地图标在 Fletcher Cove 的公共入口。",
+      "rides": [["101", "gilman", "solana-lomas"]],
+      "walk": "下车后向西步行至 Fletcher Cove Beach Park，从公共坡道下到沙滩。",
+      "note": "从 Gilman Transit Center 乘往 Oceanside 方向的 101 路。"
+    },
+    {
       "id": "point-loma", "name": "Point Loma · Cabrillo", "group": "公园与活动",
       "photos": [
         {"src": "photos/PointLoma1.jpg"},
@@ -142,9 +153,19 @@
       "id": "los-penasquitos-canyon", "name": "Los Peñasquitos Canyon", "group": "公园与活动",
       "photos": [{"src": "photos/LosPenasquitosCanyon.jpg"}],
       "coordinates": [32.92983, -117.14412],
-      "description": "看腻了海滩可以来峡谷徒步，这里能看到草地、湿地和溪流。地图标的是峡谷南侧、Camino Ruiz Park 的步道入口。",
+      "description": "看腻了海滩可以来峡谷徒步，这里能看到草地、湿地、溪流和一处小瀑布。地图标的是峡谷南侧、Camino Ruiz Park 的步道入口。",
       "rides": [["237", "gilman", "camino-ruiz"]],
       "walk": "沿 Camino Ruiz 向北步行到公园步道入口。", "note": "Rapid 237 在工作日运行，出发前查看班次。"
+    },
+    {
+      "id": "annies-canyon-trail", "name": "Annie’s Canyon Trail", "group": "公园与活动",
+      "photos": [{"src": "photos/AnniesCanyonTrail.jpg", "alt": "Annie’s Canyon Trail 狭窄砂岩峡谷里的梯子"}],
+      "coordinates": [33.00531, -117.26387],
+      "description": "Solana Beach 附近一条约两公里的徒步路线。狭窄的砂岩峡谷像天然迷宫，窄段有梯子，也被叫作小羚羊谷。",
+      "rides": [["101", "gilman", "solana-lomas"]],
+      "walk": "下车后走到 North Rios Avenue 尽头的步道入口，沿 Rios Avenue Trail 前往峡谷。",
+      "via": [[32.99236, -117.26893], [33.00358, -117.2725], [33.00536, -117.26536]],
+      "note": "从 Gilman Transit Center 乘往 Oceanside 方向的 101 路。虚线示意步行区间。"
     },
     {
       "id": "balboa-park", "name": "Balboa Park", "group": "公园与活动",
@@ -209,6 +230,10 @@
     },
     {
       "id": "old-town", "name": "Old Town San Diego", "group": "城区与商圈",
+      "photos": [
+        {"src": "photos/OldTown1.jpg"},
+        {"src": "photos/OldTown2.jpg"}
+      ],
       "coordinates": [32.75453, -117.19737],
       "description": "轻轨站旁就是 Old Town 的墨西哥风情街，可以在老城广场和周围的历史建筑、餐馆、小店之间逛一圈。",
       "rides": [["510", "campus", "old-town-rail"]], "walk": "从车站走到老城广场。"
